@@ -1,0 +1,264 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:Georgia, serif;
+
+    background:linear-gradient(135deg,#b8860b,#ffd700,#fff3a0);
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:30px;
+
+}
+
+.pantalla{
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.oculto{
+
+    display:none;
+
+}
+
+.pergamino{
+
+    width:90%;
+    max-width:720px;
+
+    background:#f6ebc7;
+
+    color:#2b2418;
+
+    padding:50px;
+
+    border-radius:18px;
+
+    text-align:center;
+
+    box-shadow:0 12px 35px rgba(0,0,0,.35);
+
+    border:4px solid #c79d35;
+
+}
+
+h2{
+
+    margin-bottom:25px;
+
+    font-size:34px;
+
+}
+
+h3{
+
+    margin-top:25px;
+
+    margin-bottom:18px;
+
+}
+
+p{
+
+    line-height:1.8;
+
+    margin-bottom:25px;
+
+    font-size:18px;
+
+}
+
+button{
+
+    background:#c79d35;
+
+    color:white;
+
+    border:none;
+
+    border-radius:12px;
+
+    padding:16px 35px;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+}
+
+button:hover{
+
+    transform:scale(1.05);
+
+    background:#b88723;
+
+}
+
+input{
+
+    width:100%;
+
+    padding:16px;
+
+    border:none;
+
+    border-radius:10px;
+
+    text-align:center;
+
+    font-size:18px;
+
+    outline:none;
+
+}
+
+#mensaje{
+
+    margin-top:20px;
+
+    font-weight:bold;
+
+    min-height:30px;
+
+    color:#2d6b2d;
+
+}
+
+.progreso{
+
+    margin-bottom:30px;
+
+}
+
+.barra{
+
+    width:100%;
+
+    height:22px;
+
+    background:#d9d9d9;
+
+    border-radius:25px;
+
+    overflow:hidden;
+
+    box-shadow:inset 0 2px 6px rgba(0,0,0,.15);
+
+}
+
+#barraProgreso{
+
+    width:0%;
+
+    height:100%;
+
+    background:linear-gradient(90deg,#43a047,#8bc34a);
+
+    transition:width .4s ease;
+
+}
+
+#textoProgreso{
+
+    margin-top:12px;
+
+    font-weight:bold;
+
+    font-size:16px;
+
+}
+
+#misionFinal .pergamino{
+
+    border-color:#d4af37;
+
+}
+
+#pantallaFinal .pergamino{
+
+    border-color:#4caf50;
+
+}
+
+#epilogo{
+
+    margin-top:35px;
+
+    font-style:italic;
+
+    font-size:20px;
+
+    color:#6b4b16;
+
+    animation:aparecer 1.5s ease;
+
+}
+
+@keyframes aparecer{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(15px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+@media(max-width:700px){
+
+    .pergamino{
+
+        padding:30px;
+
+    }
+
+    h2{
+
+        font-size:28px;
+
+    }
+
+    p{
+
+        font-size:17px;
+
+    }
+
+    button{
+
+        width:100%;
+
+    }
+
+}

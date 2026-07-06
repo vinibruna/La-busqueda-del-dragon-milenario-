@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>La Búsqueda del Dragón Milenario</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- INTRO -->
+
+    <section id="intro" class="pantalla">
+
+        <div class="pergamino">
+
+            <h2>🐉 La Búsqueda del Dragón Milenario 🐉</h2>
+
+            <h3>🎯 Objetivo de la misión</h3>
+
+            <p>
+                Encontrar las <strong>24 Reliquias del Dragón Milenario.</strong>
+            </p>
+
+            <h3>📜 Reglas</h3>
+
+            <p>
+                ✦ Abre solo un regalo a la vez.
+                <br><br>
+
+                ✦ Lee con atención cada acertijo.
+                <br><br>
+
+                ✦ La siguiente reliquia solo podrá encontrarse resolviendo la pista anterior.
+                <br><br>
+
+                ✦ Disfruta el viaje… porque toda gran aventura merece ser vivida paso a paso.
+            </p>
+
+            <button id="comenzar">
+                ✨ START ✨
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- RELIQUIAS -->
+
+    <section id="reliquia" class="pantalla oculto">
+
+        <div class="pergamino">
+
+            <div class="progreso">
+
+                <div class="barra">
+
+                    <div id="barraProgreso"></div>
+
+                </div>
+
+                <p id="textoProgreso"></p>
+
+            </div>
+
+            <h2 id="nombreReliquia"></h2>
+
+            <p id="textoAcertijo"></p>
+
+            <input
+                type="text"
+                id="respuesta"
+                placeholder="Escribe tu respuesta..."
+            >
+
+            <br><br>
+
+            <button id="verificar">
+
+                Verificar
+
+            </button>
+
+            <p id="mensaje"></p>
+
+        </div>
+
+    </section>
+
+    <!-- MISIÓN CASI COMPLETADA -->
+
+    <section id="misionFinal" class="pantalla oculto">
+
+        <div class="pergamino">
+
+            <h2>✨ MISIÓN CASI COMPLETADA ✨</h2>
+
+            <p>
+
+                Has reunido las <strong>veintitrés reliquias</strong> que el Dragón Milenario escondió por todo el reino.
+
+                <br><br>
+
+                Cada acertijo resuelto demostró tu ingenio; cada reliquia encontrada, tu determinación.
+
+                <br><br>
+
+                El Dragón Milenario ha observado cada uno de tus pasos… y ha decidido que eres digna de recibir la última reliquia.
+
+                <br><br>
+
+                <strong>Solo queda un desafío más.</strong>
+
+                <br><br>
+
+                <strong>La Reliquia del Héroe te espera.</strong>
+
+            </p>
+
+            <button id="continuarFinal">
+
+                ⚔️ CONTINUAR ⚔️
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- PANTALLA FINAL -->
+
+    <section id="pantallaFinal" class="pantalla oculto">
+
+        <div class="pergamino">
+
+            <h2>🐉✨ MISIÓN COMPLETADA ✨</h2>
+
+            <p>
+
+                Las <strong>24 Reliquias</strong> han sido reunidas.
+
+                <br><br>
+
+                Muchos comienzan una aventura…
+
+                <br><br>
+
+                …pero muy pocos llegan hasta el final.
+
+                <br><br>
+
+                Hoy demostraste que la verdadera fuerza no proviene de una espada, sino de tu curiosidad, tu valentía y tu corazón.
+
+                <br><br>
+
+                El Dragón Milenario te nombra oficialmente…
+
+                <br><br>
+
+                <strong>🏆 Heroína del Reino 🏆</strong>
+
+                <br><br>
+
+                Que esta reliquia te acompañe en todas las aventuras que aún están por venir.
+
+                <br><br>
+
+                <strong>✨ Feliz cumpleaños, Pieri. ✨</strong>
+
+                <br><br>
+
+                Te ama infinitamente, tu familia, amigos y cachorros. 💫
+
+            </p>
+
+            <p
+                id="epilogo"
+                style="display:none;margin-top:40px;font-style:italic;">
+
+                Las mejores aventuras nunca terminan...
+                solo esperan a que un héroe vuelva a responder la llamada.
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
